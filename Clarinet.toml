@@ -13,6 +13,10 @@ epoch = 3.1
 path = 'contracts/Customer-Loyalty-Rewards.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.Bill-Splitter]
+path = 'contracts/Bill-Splitter.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
