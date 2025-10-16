@@ -21,6 +21,10 @@ epoch = 3.1
 path = 'contracts/Emergency-Payment-Scheduler.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.Usage-Dispute-Resolution]
+path = 'contracts/Usage-Dispute-Resolution.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
